@@ -11,6 +11,19 @@
         "OSL-3.0",
         "AFL-3.0"
     ],
+    "homepage": "https://github.com/byte8io/magento-url-rewrite-generator",
+    "support": {
+        "email": "support@byte8.io",
+        "issues": "https://github.com/byte8io/magento-url-rewrite-generator/issues",
+        "source": "https://github.com/byte8io/magento-url-rewrite-generator"
+    },
+    "authors": [
+        {
+            "name": "Byte8 Ltd",
+            "email": "support@byte8.io",
+            "homepage": "https://byte8.io"
+        }
+    ],
     "autoload": {
         "files": [
             "registration.php"

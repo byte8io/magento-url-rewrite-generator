@@ -155,7 +155,13 @@ On most setups this is managed automatically by Magento's consumer runner / cron
 
 ## Support
 
-Byte8 Ltd — support@byte8.io
+Byte8 Ltd — support@byte8.io, or open an issue on
+[GitHub](https://github.com/byte8io/magento-url-rewrite-generator/issues).
+
+## About
+
+Built and maintained by [Byte8](https://byte8.io), makers of monitoring,
+deployment and integration tools for Magento, Adobe Commerce and Mage-OS.
 
 ## License
 
