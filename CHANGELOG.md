@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4](https://github.com/byte8io/magento-url-rewrite-generator/compare/v1.0.3...v1.0.4) (2026-12-20)
+
+
+### Documentation
+
+* add homepage, support, authors and About section ([35ee9c2](https://github.com/byte8io/magento-url-rewrite-generator/commit/35ee9c2a2594d411ff6154398ea6e704af5b2417))
+
 ## [1.0.3](https://github.com/byte8io/magento-url-rewrite-generator/compare/v1.0.2...v1.0.3) (2026-10-12)
 
 
